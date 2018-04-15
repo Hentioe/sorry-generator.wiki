@@ -83,7 +83,7 @@ Dialogue: 0,0:00:19.60,0:00:21.60,sorry,,0,0,0,,天天找 天天找
 
     ````
     curl -X POST http://your.api.server/upload/res \
-    -F "file=@./assets/res.zip" \
+    -F "file=@./res.zip" \
     -H "Content-Type: multipart/form-data"
     ````
 
