@@ -81,8 +81,10 @@ Dialogue: 0,0:00:19.60,0:00:21.60,sorry,,0,0,0,,天天找 天天找
 
 2. 远程安装
 
-    `curl -X POST http://your.api.server/upload/res \
-  -F "file=@./assets/res.zip" \
-  -H "Content-Type: multipart/form-data"`
+    ````
+    curl -X POST http://your.api.server/upload/res \
+    -F "file=@./assets/res.zip" \
+    -H "Content-Type: multipart/form-data"
+    ````
 
 可以发现，本地安装也就是在运行 `sorry-generator` 的机器上直接执行 `sorry-generarot` 并附带上 `-i` 参数。而远程安装即通过前端上传文件的方式，对于普通而言就是在网页上直接上传资源包。
